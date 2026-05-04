@@ -1,0 +1,441 @@
+/* my main stylesheet for Static Haze */
+
+*{ margin:0; padding:0; box-sizing:border-box; }
+
+body{
+  font-family: 'Inter', sans-serif;
+  /* not using pure black since #0f0f0f feels warmer */
+  background: #0f0f0f;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+a{ text-decoration:none; color:inherit; }
+
+img{ width:100%; display:block; }
+
+ul{ list-style:none; padding:0; margin:0; }
+
+
+/* NAV section */
+
+nav{
+  background: #0f0f0f;
+  border-bottom: 1px solid #222;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 60px;
+}
+
+/* logo with same font style to keep it consistent*/
+.sh-logo{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 5px;
+  color: #fff;
+}
+
+nav ul{ display:flex; gap:36px; }
+
+nav ul li a{
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #888;
+}
+
+/* same style for hover and active page link */
+nav ul li a:hover,
+nav ul li a.active{ color:#fff; }
+
+
+/* SH-LANDING and hero section */
+
+header.sh-landing{
+  background-image:
+    linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('../images/hero.jpg');
+  background-color: #111;
+  background-size: cover;
+  background-position: center;
+  height: 92vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 18px;
+}
+
+header.sh-landing h1{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 120px;
+  letter-spacing: 12px;
+  color: #fff;
+  line-height: 1;
+}
+
+header.sh-landing p{
+  font-size: 13px;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #aaa;
+}
+
+/* noise button white fill that inverts on hover
+   border stays so button doesnt collapse */
+.noise-btn{
+  margin-top: 8px;
+  padding: 13px 38px;
+  border: 2px solid #f0f0f0;
+  background: #f0f0f0;
+  color: #0f0f0f;
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.noise-btn:hover{
+  background: transparent;
+  color: #f0f0f0;
+}
+
+
+/* HAZE-PICKS with top 3 products */
+
+.haze-picks{
+  padding: 90px 60px;
+  background: #0f0f0f;
+}
+
+.haze-picks h2{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 40px;
+  letter-spacing: 5px;
+  color: #f0f0f0;
+  margin-bottom: 36px;
+}
+
+/* 3 equal columns for the product cards */
+.haze-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.haze-card{
+  background: #161616;
+  border: 1px solid #252525;
+  overflow: hidden;
+}
+
+.haze-card img{
+  height: 300px;
+  object-fit: cover;
+}
+
+.haze-card h3{
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 14px 14px 4px;
+  color: #eee;
+}
+
+/* going to leave as secondary to keeping it toned down*/
+.haze-price{
+  font-size: 13px;
+  padding: 4px 14px 16px;
+  color: #888;
+}
+
+.haze-card:hover{ border-color:#f0f0f0; }
+
+
+/* NOISE STRIP
+   thin white announcement bar between sections
+   for new drops or limited stock alerts */
+
+.noise-strip{
+  background: #efefef;
+  color: #111;
+  text-align: center;
+  padding: 18px 60px;
+}
+
+.noise-strip p{
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+
+
+/* SH-CATEGORIES
+   two categories right now for hoodies and hats
+   */
+
+.sh-categories{ padding:90px 60px; background:#0f0f0f; }
+
+.sh-categories h2{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 40px;
+  letter-spacing: 5px;
+  color: #f0f0f0;
+  margin-bottom: 36px;
+}
+
+/* catalog layout with two side by side columns */
+.cat-layout{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.cat-tile{
+  display: block;
+  border: 1px solid #252525;
+  overflow: hidden;
+  text-align: center;
+}
+
+.cat-tile img{ height:360px; object-fit:cover; }
+
+/* input a label bar underneath each category image */
+.cat-tile h3{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 26px;
+  letter-spacing: 4px;
+  padding: 18px;
+  background: #161616;
+  color: #f0f0f0;
+}
+
+.cat-tile:hover{ border-color:#f0f0f0; }
+
+
+/* FOOTER */
+
+footer{
+  background: #080808;
+  border-top: 1px solid #1e1e1e;
+  padding: 36px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sh-wordmark{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px;
+  letter-spacing: 5px;
+  color: #fff;
+}
+
+footer ul{ display:flex; gap:28px; }
+
+footer ul li a{
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #666;
+}
+
+footer ul li a:hover{ color:#fff; }
+
+/*  doesnt need to stand out too much */
+.sh-copy{ font-size:10px; letter-spacing:1px; color:#444; }
+
+/* Shop page using same nav and footer styles as homepage*/
+
+
+.sh-page-header{
+  background: #0f0f0f;
+  padding: 60px 60px 20px;
+}
+
+.sh-page-header h1{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 52px;
+  letter-spacing: 6px;
+  color: #f0f0f0;
+}
+
+/* caption under the shop heading*/
+.sh-page-header p{
+  font-size: 13px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #666;
+  margin-top: 8px;
+}
+
+/* filter bar with category buttons */
+.sh-filter-bar{
+  padding: 20px 60px 40px;
+  background: #0f0f0f;
+  border-bottom: 1px solid #222;
+}
+
+.sh-filter-bar ul{
+  display: flex;
+  gap: 16px;
+}
+
+.sh-filter{
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #888;
+  padding: 8px 20px;
+  display: inline-block;
+  border: 1px solid #333;
+}
+
+/* filter matches the button style */
+.sh-filter:hover,
+.sh-filter.active{
+  color: #f0f0f0;
+  border-color: #f0f0f0;
+}
+
+/* full grid of products utilizing 3 columns same as homepage*/
+.sh-catalog-grid{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+
+.sh-about{
+  padding: 90px 60px;
+  background: #0f0f0f;
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.sh-about-text{
+  flex:1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sh-about-text h2{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 52px;
+  letter-spacing: 6px;
+  color: #f0f0f0;
+}
+
+.sh-about-text p{
+  font-size: 15px;
+  line-height: 1.8;
+  color: #999;
+}
+
+.sh-about-img{
+  flex:1;
+}
+
+.sh-about-img img{
+  height: 500px;
+  object-fit: cover;
+}
+
+
+/* Contact pages using a table to display contact info*/
+
+.sh-contact-header{
+  padding: 60px 60px 20px;
+  background: #0f0f0f;
+}
+
+.sh-contact-header h2{
+  font-family: 'Bebas Neue',  sans-serif;
+  font-size: 52px;
+  letter-spacing: 6px;
+  color: #f0f0f0;
+}
+
+.sh-contact-header p{
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #666;
+  margin-top: 8px;
+}
+
+.sh-contact-wrap{
+  padding: 40px 60px 90px;
+  background: #0f0f0f;
+}
+
+.sh-table-side h3{
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 4px;
+  color: #f0f0f0;
+  margin-bottom: 28px;
+}
+
+/* main table styles */
+.sh-contact-table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* header row white background  fits the color scheme and makes it easier to read */
+.sh-contact-table thead tr{
+  background: #f0f0f0;
+  color: #0f0f0f;
+}
+
+.sh-contact-table th{
+  font-size: 11px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 16px 20px;
+  text-align: left;
+}
+.sh-contact-table tbody tr{
+  border-bottom: 1px solid #222;
+  background: #161616;
+}
+
+.sh-contact-table tbody tr:nth-child(even){
+  background: #111;
+}
+
+.sh-contact-table td{
+  padding: 18px 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+
+/* first column will act like a label */
+.sh-contact-table tbody td:first-child{
+  color: #f0f0f0;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+/* footer row with a subtle background */
+.sh-contact-table tfoot tr{
+  background: #0a0a0a;
+  border-top: 1px solid #333;
+}
+
+.sh-contact-table tfoot td{
+  padding: 16px 20px;
+  font-size: 12px;
+  color: #555;
+  letter-spacing: 1px;
+}
